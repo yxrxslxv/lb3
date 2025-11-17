@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Галерея — переміщення та параметри</title>
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Вертикальна галерея — змінюйте порядок та параметри зображень</h2>
+    <p>Клацніть по зображенню, щоб вибрати його. Потім використовуйте кнопки або поля нижче.</p>
+
+    <div class="layout">
+
+        <!-- Галерея -->
+        <section class="gallery-card">
+            <div class="gallery-header">
+                <h3>Галерея</h3>
+            </div>
+
+            <div id="imagesList" class="images-list">
+                <div class="image-item" data-index="0">
+                    <img class="thumb" src="https://picsum.photos/200/150?1" alt="Image 1">
+                    <div class="meta"><b>Зображення 1</b></div>
+                </div>
+
+                <div class="image-item" data-index="1">
+                    <img class="thumb" src="https://picsum.photos/200/150?2" alt="Image 2">
+                    <div class="meta"><b>Зображення 2</b></div>
+                </div>
+
+                <div class="image-item" data-index="2">
+                    <img class="thumb" src="https://picsum.photos/200/150?3" alt="Image 3">
+                    <div class="meta"><b>Зображення 3</b></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Панель параметрів -->
+        <section class="controls">
+            <h3>Параметри вибраного зображення</h3>
+
+            <div class="updown">
+                <button id="btnUp" class="btn secondary">Вище</button>
+                <button id="btnDown" class="btn secondary">Нижче</button>
+            </div>
+            <br>
+
+            <div class="row">
+                <label>Ширина (px):</label>
+                <input id="inputWidth" type="number" min="50" value="">
+            </div>
+
+            <div class="row">
+                <label>Висота (px):</label>
+                <input id="inputHeight" type="number" min="50" value="">
+            </div>
+
+            <div class="row">
+                <label>Товщина рамки (px):</label>
+                <input id="inputBorder" type="number" min="0" value="">
+            </div>
+
+            <div class="row">
+                <label>Alt текст:</label>
+                <input id="inputAlt" type="text" value="">
+            </div>
+
+            <button id="btnApply" class="btn">Застосувати зміни</button>
+        </section>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
